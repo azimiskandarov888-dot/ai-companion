@@ -48,3 +48,7 @@ ios/*.xcodeproj
 
 # Logs
 *.log
+
+# Local copies: a database backup and a packed kit, not source
+backend/data.zip
+world3d-kit.zip
